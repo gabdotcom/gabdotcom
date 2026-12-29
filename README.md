@@ -63,8 +63,6 @@ An end-to-end enterprise topology combining VLANs, 802.1Q trunking, EtherChannel
 - **[OSPF Multi-Router Network](https://github.com/gabdotcom/networking-labs-portfolio/tree/main/06-Dynamic-Routing/ospf-multi-router)** — Single-area OSPFv2, neighbor adjacency, DR/BDR election, and default-route advertisement.
 - **[ACLs & Port Security](https://github.com/gabdotcom/networking-labs-portfolio/tree/main/07-Security-ACLs/acls-port-security)** — Standard and extended ACLs, sticky MACs, violation modes, and policy enforcement.
 
-[**See all 12–15 labs in the portfolio →**](https://github.com/gabdotcom/networking-labs-portfolio)
-
 [**Open the full portfolio →**](https://github.com/gabdotcom/networking-labs-portfolio)
 
 ## Toolkit
@@ -77,12 +75,6 @@ An end-to-end enterprise topology combining VLANs, 802.1Q trunking, EtherChannel
 **Systems:** Fedora Linux · Ubuntu · Bash · Git · Markdown  
 **Background:** PHP · Laravel · MySQL · HTML/CSS
 
-## Roadmap
-
-I'm following a written plan: **CCNA + 12–15 documented labs + an enterprise capstone by Q1 2027.**  
-It covers the study phases, mastery gates, and what "hireable" means to me.
-
-[**Read the roadmap →**](https://github.com/gabdotcom/networking-labs-portfolio/blob/main/ROADMAP.md)
 
 ---
 
